@@ -1,0 +1,13 @@
+package com.fahmi.taskflow
+
+import org.junit.jupiter.api.Test
+import org.springframework.boot.test.context.SpringBootTest
+
+@SpringBootTest
+class TaskflowApplicationTests {
+
+	@Test
+	fun contextLoads() {
+	}
+
+}
